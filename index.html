@@ -52,8 +52,8 @@
             Para asegurar la máxima adherencia y que tu set dure entre <strong>4 y 5 semanas</strong>, recordá asistir a tu turno <strong>sin rímel ni maquillaje</strong> en los ojos.
           </p>
           <ul class="lista-tips">
-            <li>✨ Retoque recomendado a los <strong>15 días</strong> ($15.000).</li>
-            <li>✨ La reserva se confirma abonando la seña de <strong>$10.000</strong>.</li>
+            <li>✨ Retoque recomendado a los <strong>15 días</strong> (<span data-precio="retoque"></span>).</li>
+            <li>✨ La reserva se confirma abonando la seña de <strong><span data-precio="sena"></span></strong>.</li>
             <!--<li>✨ Diseños personalizados: <strong>Doll Eye, Ardilla y Cat Eye</strong>.</li>-->
           </ul>
         </div>
@@ -104,7 +104,7 @@
         <div class="seccion-header">
           <span class="etiqueta">Turnos</span>
           <h2>Reservá tu Cita</h2>
-          <p>Completá tus datos, aboná la seña de <strong>$10.000</strong> y enviá tu comprobante por WhatsApp.</p>
+          <p>Completá tus datos, aboná la seña de <strong><span data-precio="sena"></span></strong> y enviá tu comprobante por WhatsApp.</p>
         </div>
 
         <div class="reserva-layout">
@@ -159,7 +159,7 @@
             </div>
 
             <div class="campo">
-              <label for="metodo-pago">¿Cómo vas a abonar la seña de $10.000?</label>
+              <label for="metodo-pago">¿Cómo vas a abonar la seña de <span data-precio="sena"></span>?</label>
               <select id="metodo-pago">
                 <option value="Link de Mercado Pago">Link de Mercado Pago</option>
                 <option value="Transferencia por Alias / CVU">Transferencia por Alias / CVU</option>
@@ -187,13 +187,13 @@
 
           <!-- Panel de Pago con Mercado Pago y Datos Bancarios -->
           <aside class="tarjeta-pago">
-            <h3>1. Aboná tu seña ($10.000)</h3>
+            <h3>1. Aboná tu seña (<span data-precio="sena"></span>)</h3>
             <p class="texto-chico">
-              Para bloquear tu día y horario se solicita una seña de <strong>$10.000</strong>. El resto se abona el día del turno.
+              Para bloquear tu día y horario se solicita una seña de <strong><span data-precio="sena"></span></strong>. El resto se abona el día del turno.
             </p>
 
             <a
-              href="https://mpago.la/1b9nE7Q"
+              href="#" id="link-mercado-pago"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-mp btn-ancho"

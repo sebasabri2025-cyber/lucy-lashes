@@ -16,55 +16,87 @@ const CONFIG_LUCY = {
   duracionGeneral: "4 a 5 semanas"
 };
 
-// Listado de servicios con precios reales
+// Listado actualizado de servicios y precios
 const SERVICIOS_LUCY = [
   {
-    id: "anime",
-    nombre: "Pestañas Efecto Anime",
-    categoriaPrecio: "25000",
-    precio: 25000,
+    id: "clasicas",
+    nombre: "Pestañas Clásicas",
+    categoriaPrecio: "35000",
+    precio: 35000,
     duracion: "4 a 5 semanas",
-    descripcion: "Picos definidos y mirada expresiva estilo editorial, adaptada a tu ojo."
-  },
-  {
-    id: "tecnologicas",
-    nombre: "Pestañas Tecnológicas",
-    categoriaPrecio: "25000",
-    precio: 25000,
-    duracion: "4 a 5 semanas",
-    descripcion: "Fibras tecnológicas ultrafinas y livianas con acabado impecable y duradero."
-  },
-  {
-    id: "foxy",
-    nombre: "Pestañas Efecto Foxy",
-    categoriaPrecio: "28000",
-    precio: 28000,
-    duracion: "4 a 5 semanas",
-    descripcion: "Mirada rasgada y alargada hacia el extremo exterior para un efecto delineado."
-  },
-  {
-    id: "wispy",
-    nombre: "Pestañas Efecto Wispy",
-    categoriaPrecio: "28000",
-    precio: 28000,
-    duracion: "4 a 5 semanas",
-    descripcion: "Textura con diferentes largos que aporta volumen aireado y naturalidad."
+    descripcion: "Técnica pelo por pelo que realza tus pestañas naturales con un acabado delicado y elegante."
   },
   {
     id: "hibridas",
     nombre: "Pestañas Híbridas",
-    categoriaPrecio: "28000",
-    precio: 28000,
+    categoriaPrecio: "32000",
+    precio: 32000,
     duracion: "4 a 5 semanas",
     descripcion: "Combinación equilibrada entre pelo por pelo clásico y abanicos de volumen."
   },
   {
+    id: "anime",
+    nombre: "Pestañas Efecto Anime",
+    categoriaPrecio: "35000",
+    precio: 35000,
+    duracion: "4 a 5 semanas",
+    descripcion: "Picos definidos y mirada expresiva estilo editorial, adaptada a tu ojo."
+  },
+  {
+    id: "wispy",
+    nombre: "Pestañas Efecto Wispy",
+    categoriaPrecio: "35000",
+    precio: 35000,
+    duracion: "4 a 5 semanas",
+    descripcion: "Textura con diferentes largos que aporta volumen aireado y naturalidad."
+  },
+  {
+    id: "hawaiano",
+    nombre: "Pestañas Efecto Hawaiano",
+    categoriaPrecio: "30000",
+    precio: 30000,
+    duracion: "4 a 5 semanas",
+    descripcion: "Volumen ligero y delicado que realza la mirada con un acabado suave y definido."
+  },
+  {
+    id: "foxy",
+    nombre: "Pestañas Efecto Foxy",
+    categoriaPrecio: "35000",
+    precio: 35000,
+    duracion: "4 a 5 semanas",
+    descripcion: "Mirada rasgada y alargada hacia el extremo exterior para un efecto delineado."
+  },
+  {
     id: "lifting",
     nombre: "Efecto Lifting",
-    categoriaPrecio: "28000",
-    precio: 28000,
+    categoriaPrecio: "35000",
+    precio: 35000,
     duracion: "4 a 5 semanas",
     descripcion: "Curvatura y elevación marcada que realza la apertura natural de tus ojos."
+  },
+  {
+    id: "rimel",
+    nombre: "Pestañas Efecto Rímel",
+    categoriaPrecio: "35000",
+    precio: 35000,
+    duracion: "4 a 5 semanas",
+    descripcion: "Pestañas definidas e intensas que recrean el efecto del maquillaje sin necesidad de aplicar rímel."
+  },
+  {
+    id: "tecnologicas",
+    nombre: "Pestañas Tecnológicas 2D, 3D y 4D",
+    categoriaPrecio: "32000",
+    precio: 32000,
+    duracion: "4 a 5 semanas",
+    descripcion: "Fibras tecnológicas ultrafinas y livianas que aportan volumen y definición con un acabado delicado."
+  },
+  {
+    id: "tecnologicas-5d-6d",
+    nombre: "Pestañas Tecnológicas 5D y 6D",
+    categoriaPrecio: "35000",
+    precio: 35000,
+    duracion: "4 a 5 semanas",
+    descripcion: "Mayor volumen e intensidad para una mirada impactante, con fibras livianas y un acabado definido."
   },
   {
     id: "retoque",

@@ -6,6 +6,29 @@
 function formatearPesos(numero) {
   return "$" + numero.toLocaleString("es-AR");
 }
+// Actualizar precios y enlace de pago desde catalogo.js
+function actualizarDatosComerciales() {
+  // Actualizar todos los importes de la seña
+  document.querySelectorAll('[data-precio="sena"]').forEach((elemento) => {
+    elemento.textContent = formatearPesos(CONFIG_LUCY.senaMonto);
+  });
+
+  // Actualizar el precio del retoque
+  const retoque = SERVICIOS_LUCY.find((servicio) => servicio.id === "retoque");
+
+  if (retoque) {
+    document.querySelectorAll('[data-precio="retoque"]').forEach((elemento) => {
+      elemento.textContent = formatearPesos(retoque.precio);
+    });
+  }
+
+  // Actualizar el enlace de Mercado Pago
+  const linkMP = document.getElementById("link-mercado-pago");
+
+  if (linkMP) {
+    linkMP.href = CONFIG_LUCY.linkMercadoPago;
+  }
+}
 
 // 1. Dibujar las tarjetas de servicios en pantalla (sin botón de elección)
 function renderizarServicios(filtro = "todos") {
@@ -199,6 +222,7 @@ document.addEventListener("DOMContentLoaded", () => {
     inputFecha.min = hoy;
   }
 
+   actualizarDatosComerciales();
   renderizarServicios();
   cargarSelectServicios();
   actualizarResumenTurno();
